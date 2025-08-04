@@ -1,0 +1,85 @@
+@import "tailwindcss";
+:root {
+  /* Light mode colors */
+  --bg-main: #f9f7f7;
+  --text-main: #3f3f44;
+  --accent: #88b7b5;
+  --accent-light: #a8d8d6;
+  --accent-dark: #6a9c9a;
+  --card-bg: #ffffff;
+  --error: #ff9a9a;
+  --success: #a8e6cf;
+  
+  /* Pastel colors */
+  --pastel-green: #a8e6cf;
+  --pastel-blue: #dcedc1;
+  --pastel-yellow: #ffd3b6;
+  --pastel-pink: #ffaaa5;
+  --pastel-purple: #d4a5c9;
+}
+
+.dark {
+  /* Dark mode colors */
+  --bg-main: #1a1a2e;
+  --text-main: #e6e6e6;
+  --accent: #4db8b6;
+  --accent-light: #6dd8d6;
+  --accent-dark: #2a9c9a;
+  --card-bg: #16213e;
+  --error: #d16666;
+  --success: #6dccaa;
+  
+  /* Adjusted pastel colors for dark mode */
+  --pastel-green: #6dccaa;
+  --pastel-blue: #a3d2ca;
+  --pastel-yellow: #ffb347;
+  --pastel-pink: #ff8b94;
+  --pastel-purple: #c79ecf;
+}
+/* Admin specific styles */
+.admin-content {
+  transition: margin-left 0.3s ease;
+}
+
+/* Responsive sidebar */
+@media (max-width: 767px) {
+  .mobile-menu-active {
+    transform: translateX(0) !important;
+  }
+}
+
+/* Pastel theme extensions */
+.bg-pastel-green-dark {
+  background-color: #a8b4a9;
+}
+/* Active link indicator */
+.nav-active {
+  background-color: var(--pastel-green);
+  color: white;
+}
+/* Add to your CSS */
+.sidebar-item {
+  transition: all 0.2s ease;
+}
+
+.sidebar-item:hover {
+  transform: translateX(4px);
+}
+
+.active-indicator {
+  box-shadow: 3px 0 0 0 var(--pastel-green) inset;
+}
+/* Pastel color palette */
+.bg-pastel-beige { background-color: #f8f4e9; }
+.bg-pastel-card { background-color: #fff9f2; }
+.text-pastel-dark { color: #5a4a42; }
+.text-pastel-green { color: #b8c4b9; }
+.bg-pastel-green { background-color: #b8c4b9; }
+.border-pastel-border { border-color: #e8d5c5; }
+/* Update your Login.jsx button */
+button[type="submit"] {
+  background-color: var(--accent);
+  &:hover {
+    background-color: #a8b4a9; /* Slightly darker green */
+  }
+}
