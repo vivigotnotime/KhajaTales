@@ -26,5 +26,4 @@ Khaja Tales is a healthy meal delivery web application built using the **MERN** 
 
 
 ## Youtube Video link:
- https://youtu.be/rboBZK2Si0o (the first video)
- https://youtu.be/zwj8NXbCLJA (the second video)
+ https://youtu.be/XtHEr3Ms-oI
